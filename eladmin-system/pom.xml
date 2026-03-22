@@ -96,5 +96,5 @@
                 </configuration>
             </plugin>
         </plugins>
-    </build>
+            <!-- 跳过单元测试 -->
 </project>
